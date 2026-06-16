@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: seamless-media-polish
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: MEDIA_POLISH_SECRET
+        generateValue: true
